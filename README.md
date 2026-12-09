@@ -6,7 +6,7 @@ Explore how Haar wavelets separate coarse structure from fine detail. Adjust a t
 
 Academic project for the **Visualisation de Données** course at Polytech Grenoble.
 
-**Authors: Arhan UNAY and Hani Dirani SAFAWI.**
+**Repository maintainer: Arhan UNAY.**
 
 ## Features
 
